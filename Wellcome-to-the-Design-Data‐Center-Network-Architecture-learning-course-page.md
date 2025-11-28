@@ -1,7 +1,7 @@
 Welcome to the Design-DataCenter-Networks---Learning-repository wiki!
 # Содержание курса
 ## Топологии сети
-** рассмотрим топологии:**
+** **рассмотрим топологии:****
 *  3-tier;
 *  CLOS;
 *  Jellyfish;
